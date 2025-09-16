@@ -1,0 +1,24 @@
+<svg width="800" height="470" viewBox="0 0 800 470" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgPromo1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1020"/>
+      <stop offset="1" stop-color="#0b1426"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="470" fill="url(#bgPromo1)"/>
+  <!-- Board first (background), shifted right and slightly smaller -->
+  <g transform="translate(520,60)">
+    <rect x="0" y="0" width="260" height="340" rx="16" fill="#0f162e" stroke="#1b2547"/>
+    <rect x="14" y="260" width="80" height="80" rx="10" fill="#ffe5d4"/>
+    <text x="54" y="312" text-anchor="middle" font-size="32" font-weight="800" fill="#6b4e3d" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif">2</text>
+    <rect x="92" y="260" width="80" height="80" rx="10" fill="#cfe1ff"/>
+    <text x="132" y="312" text-anchor="middle" font-size="32" font-weight="800" fill="#2e3a54" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif">4</text>
+    <rect x="170" y="260" width="80" height="80" rx="10" fill="#ffc9de"/>
+    <text x="210" y="312" text-anchor="middle" font-size="32" font-weight="800" fill="#5c3e49" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif">8</text>
+  </g>
+  <!-- Text on top, left block -->
+  <g transform="translate(40,110)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif" font-size="44" font-weight="900" fill="#ffffff">Number Tetris+</text>
+    <text x="0" y="32" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif" font-size="16" fill="rgba(255,255,255,0.75)">Падающие числа + 2048: соединяй блоки и побивай рекорд</text>
+  </g>
+</svg>
